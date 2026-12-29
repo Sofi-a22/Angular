@@ -1,0 +1,5 @@
+<p>Panier : {{ panier.products().length }}</p>
+
+@for (item of products; track item.id) {
+  <app-product-card [product]="item" (add)="ajout($event)" />
+}

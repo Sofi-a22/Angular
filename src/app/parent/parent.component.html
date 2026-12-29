@@ -1,0 +1,7 @@
+@for (person of persons; track person.id) {
+  <app-child>
+    <h1 person-age>{{ person.age }}</h1>
+    <p>{{ person.email }}</p>
+    <h3 person-name>{{ person.name }}</h3>
+  </app-child>
+}
